@@ -1,0 +1,73 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+*.manifest
+*.spec
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Cache and logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.pyre/
+
+# Coverage reports
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+
+# IDE / Editor configs
+.vscode/
+.idea/
+.spyproject/
+.ropeproject/
+.history/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+
+# Keeping shapefiles, GeoJSONs, TIFFs, and notebooks
+!*.shp
+!*.shx
+!*.dbf
+!*.prj
+!*.geojson
+!*.json
+!*.tif
+!*.tiff
+!*.ipynb
+!*.csv
+
+# If your datasets are large (>100MB), consider storing them with Git LFS
+# and uncomment below lines:
+# *.shp filter=lfs diff=lfs merge=lfs -text
+# *.tif filter=lfs diff=lfs merge=lfs -text
